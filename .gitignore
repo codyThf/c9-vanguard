@@ -1,0 +1,40 @@
+# ==============================================================================
+# STRICT ANTI-LEAK GUARD: Sky's The Limit 2026 GRID Data License Compliance
+# NEVER commit any GRID starter files, compressed feeds, decompressed JSONL,
+# metadata CSV copies, or derived local databases/caches containing GRID data.
+# ==============================================================================
+stl-hackathon-2026-grid-starter/
+grid-data/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+*.duckdb
+*.duckdb.wal
+.local_cache/
+data_cache/
+raw_data/
+meta/
+
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
+.env
+.env.local
+.env*.local
+
+# OS / Editors
+.DS_Store
+*.log
