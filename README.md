@@ -1,6 +1,8 @@
 # C9 VANGUARD — 3D Utility Physics & Operator Anti-Strat Engine (VAL / GC)
 
 > **Cloud9 × JetBrains: Sky's The Limit Hackathon 2026** — Category 1 (*VALORANT & Game Changers Tactical Scouting, Utility Placement & Operator Profiler*) + Bonus (*Best AI-Powered Workflow Story*)
+>
+> **Live Web Demo (Zero-Leak Aggregate Mode):** https://codythf.github.io/c9-vanguard/
 
 **C9 VANGUARD** is an open-source, pro-grade tactical scouting and anti-strat war-room engineered specifically for **Cloud9 (VCT Americas)** and **Cloud9 GC (Game Changers)** coaching staffs. Using official 2025–2026 **GRID** event feeds and **3D ability-cast supplements**, C9 VANGUARD solves the exact unsolved data-science challenge highlighted in the official starter repository — **reconstructing where thrown utility actually lands** — and fuses it with **Operator/Outlaw economy & sightline profiling** and **1-click anti-strat match-prep dossiers**.
 
